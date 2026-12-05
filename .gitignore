@@ -429,4 +429,6 @@ FodyWeavers.xsd
 .DS_Store
 **/.DS_Store
 
-.fake
+.fake.idea/
+
+.idea/*
