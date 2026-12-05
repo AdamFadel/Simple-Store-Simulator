@@ -428,3 +428,5 @@ FodyWeavers.xsd
 # macOS system files
 .DS_Store
 **/.DS_Store
+
+.fake
