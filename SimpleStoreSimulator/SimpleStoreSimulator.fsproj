@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Product.fs" />
+    <Compile Include="Catalog.fs" />
+    <Compile Include="Products/BrowseProducts.fs" />
+    <Compile Include="Cart/AddToCart.fs" />
+    <Compile Include="Cart/CartManagement.fs" />
+    <Compile Include="Checkout/Checkout.fs" />
+    <Compile Include="GUI/MainForm.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+</Project>
